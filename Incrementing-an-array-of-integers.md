@@ -2,7 +2,7 @@ Source code: [array.py](https://github.com/ioloughlin/samples/blob/master/array.
 
 ***
 
-Problem description: Given an array of n digits (0-9) representing each digit in an integer, increment by one. If a 9 increments, the next digit in the array must increments.
+Problem description: Given an array of n digits (0-9) representing each digit in an integer, increment by one. If a 9 increments, the next digit in the array must increment.
 
 Example:
 Array [1,3,9,2]
